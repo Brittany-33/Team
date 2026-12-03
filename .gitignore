@@ -1,0 +1,4 @@
+__pycache__/
+trace_demo.db*
+.demo-sessions/
+.env
